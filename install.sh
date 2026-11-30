@@ -125,6 +125,7 @@ DEV_PKGS=(
   lazydocker
   lazygit
   maven
+  mistral-vibe-bin
   mtpfs
   neovim
   nginx-language-server
@@ -212,7 +213,7 @@ fi
 printf ":: Checking if paru is installed..."
 if ! command -v paru &>/dev/null; then
   printf ":: Paru not found. Installing now...\n"
-  sudo pacman -Syu --needed --noconfirm base-devel git rustup
+  sudo pacman -Syu --needed --noconfirm base-devel git rust
   rustup default stable
   git clone https://aur.archlinux.org/paru.git "$HOME/paru"
   pushd "$HOME/paru"

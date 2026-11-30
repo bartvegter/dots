@@ -13,7 +13,7 @@
 "Mod+Shift+C" = { action = "spawn vscodium", repeat = false }
 
 # Noctalia specifics
-"Mod" = "spawn noctalia msg panel-toggle launcher"
+"Mod+D" = "spawn noctalia msg panel-toggle launcher"
 "Mod+V" = "spawn noctalia msg panel-toggle clipboard"
 "Mod+M" = "spawn noctalia msg panel-toggle control-center"
 "Mod+Shift+M" = "spawn noctalia msg panel-toggle session"
@@ -40,14 +40,14 @@
 # "XF86Fn+F12" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
 
 # Focus and movement
-"Mod+Left" = "window-focus-left"
-"Mod+Down" = "window-focus-down"
-"Mod+Up" = "window-focus-up"
-"Mod+Right" = "window-focus-right"
-"Mod+H" = "window-focus-left"
-"Mod+J" = "window-focus-down"
-"Mod+K" = "window-focus-up"
-"Mod+L" = "window-focus-right"
+"Mod+Left" = "window-focus-or-output-left"
+"Mod+Down" = "window-focus-or-output-down"
+"Mod+Up" = "window-focus-or-output-up"
+"Mod+Right" = "window-focus-or-output-right"
+"Mod+H" = "window-focus-or-output-left"
+"Mod+J" = "window-focus-or-output-down"
+"Mod+K" = "window-focus-or-output-up"
+"Mod+L" = "window-focus-or-output-right"
 "Mod+F1" = "window-focus-next"
 
 "Mod+Shift+Left" = "column-move-left"
