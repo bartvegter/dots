@@ -5,6 +5,7 @@ export GDK_BACKEND=wayland,x11,*
 export GTK_THEME=adw-gtk3
 export HYPRCURSOR_SIZE=22
 export HYPRCURSOR_THEME=Bibata-Modern-Classic
+export MESA_SHADER_CACHE_MAX_SIZE=12G
 export PROTON_PASS_LINUX_KEYRING=dbus
 export QT_AUTO_SCREEN_SCALE_FACTOR=1
 export QT_QPA_PLATFORM=wayland;xcb

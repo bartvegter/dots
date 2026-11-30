@@ -1,3 +1,8 @@
+[output]
+layout = "eDP-1:0,0; DP-3:0,0"
+scales = "eDP-1:1.333333; DP-3:1"
+refresh_rate = "eDP-1:90; DP-3:165"
+
 [cursor]
 theme = "Bibata-Modern-Classic"
 size = 22

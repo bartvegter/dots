@@ -2,6 +2,9 @@
   // Extensions
   "context_servers": {},
   "agent_servers": {
+    "mistral-vibe": {
+      "type": "registry"
+    },
     "opencode": {
       "default_config_options": {
         "effort": "default",
