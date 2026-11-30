@@ -1,7 +1,6 @@
 [environment]
 CLUTTER_BACKEND = "wayland"
 EDITOR = "zeditor --wait"
-ELECTRON_OZONE_PLATFORM_HINT = "auto"
 GDK_BACKEND = "wayland,x11,*"
 GIT_EDITOR = "zeditor --wait"
 GTK_THEME = "adw-gtk3"
