@@ -160,6 +160,7 @@ USER_PKGS=(
   proton-vpn-gtk-app
   sone-bin
   syncthing
+  syncthingtray
   ticktick
   vesktop
   viewnior
