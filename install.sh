@@ -40,7 +40,7 @@ BASE_PKGS=(
   libopenraw
   libultrahdr
   libva-utils
-  luciole-git
+  luciole
   man-db
   nfs-utils
   noctalia
