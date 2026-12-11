@@ -140,6 +140,21 @@
   },
 
   "lsp": {
+    "vtsls": {
+      "settings": {
+        "typescript": {
+          "updateImportsOnFileMove": {
+            "enabled": "always"
+          }
+        },
+        "javascript": {
+          "updateImportsOnFileMove": {
+            "enabled": "always"
+          }
+        }
+      },
+      "enable_lsp_tasks": true
+    },
     "angular": {
       "initialization_options": {
         "angular_language_server_path": "~/.local/share/fnm/node-versions/v26.13.1/installation/lib/node_modules/@angular/language-server",

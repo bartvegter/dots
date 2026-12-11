@@ -21,6 +21,7 @@ BASE_PKGS=(
   ghostty
   gnome-keyring
   gvfs
+  gvfs-afc
   gvfs-dnssd
   gvfs-mtp
   gvfs-nfs
