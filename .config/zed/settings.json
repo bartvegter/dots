@@ -74,7 +74,7 @@
   // Appearance
   "theme": "Monokai Pro Ristretto",
   "icon_theme": "Colored Zed Icons Theme Dark",
-  "buffer_font_family": "JetBrainsMonoNL Nerd Font Mono",
+  "buffer_font_family": "JetBrainsMono Nerd Font Mono",
   "buffer_font_size": 14.0,
   // "ui_font_family": "Geist",
   "ui_font_size": 16.0,

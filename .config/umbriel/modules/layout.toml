@@ -1,0 +1,19 @@
+# ==============================================================================
+# Layout
+# New scrolling-layout windows start at half the output width. Without this
+# setting, each application chooses its starting width. Stacked columns retain
+# their most recently focused row when focus leaves and later returns.
+# https://docs.noctalia.dev/umbriel/layout/
+[layout]
+mode = "scrolling" # "scrolling", "dwindle", "master", or "stacking".
+
+[layout.scrolling]
+default_extent_fraction = 0.6667
+center_underfull_strip = true
+
+# A window that is alone on its workspace is maximized.
+# When a second window joins, the maximize effect is dropped and the
+# column shrinks back; when only one window is left, it is restored.
+[[window_rule]]
+match.is_alone = true
+default_maximize = true

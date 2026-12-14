@@ -31,21 +31,40 @@ default_position = { x = 0, y = 0, anchor = "bottom_right" }
 default_focused = false
 default_pinned = true
 
-# Keep game menus inside their window; a focus or workspace keybind releases the pointer.
-# [[window_rule]]
-# match.app_id = "^steam_app_.*$"
-# confine_pointer = true
+[[window_rule]]
+match.app_id = "^zen$"
+default_workspace = "1"
 
-# Scroll more slowly on the touchpad in one application.
-# [[window_rule]]
-# match.app_id = "^chromium$"
-# touchpad_scroll_factor = 0.5
+[[window_rule]]
+match.app_id = "^dev.zed.Zed$"
+default_workspace = "2"
 
-# Show title bars only when the window's workspace uses the stacking layout.
-# Keep [appearance.title_bar] mode = "off" for other layouts.
-# [[window_rule]]
-# match.layout = "stacking"
-# title_bar = "on"
+[[window_rule]]
+match.app_id = "^codium$"
+default_workspace = "2"
+
+[[window_rule]]
+match.app_id = ["vesktop", "^steam$"]
+default_workspace = "4"
+
+[[window_rule]]
+match.app_id = "^steam$"
+match.title = "Steam - Friends List"
+default_floating_size_px = { width = 300, height = 600 }
+default_position = { x = 0, y = 0, anchor = "bottom_right"}
+
+[[window_rule]]
+match.app_id = "^sone$"
+default_workspace = "5"
+
+[[window_rule]]
+match.content_type = "game"
+vrr = "always"
+
+[[window_rule]]
+match.app_id = "^steam_app_.*$"
+default_workspace = "9"
+confine_pointer = true
 
 # Keep compositor shortcuts available while a virtual machine window is focused.
 # [[window_rule]]
@@ -56,12 +75,6 @@ default_pinned = true
 # [[window_rule]]
 # match.app_id = "^obs$"
 # background_render = true
-
-# Keep matching windows visible locally but absent from screenshots and recordings.
-# See docs/user/window-rules.md#capture-protection.
-# [[window_rule]]
-# match.app_id = "^private-app$"
-# block_capture = true
 
 # Keep one application's modal dialogs as ordinary windows.
 # [[window_rule]]
@@ -81,17 +94,6 @@ default_pinned = true
 # [[window_rule]]
 # match.app_id = "^spotify$"
 # default_scratchpad = "music"
-
-# Give scratchpad windows their own border colors.
-# [[window_rule]]
-# match.is_scratchpad = true
-# border_color_focused = "#E5C07BFF"
-# border_color_unfocused = "#5C4A2AFF"
-
-# Hide enabled title bars only while a window is maximized to edges.
-# [[window_rule]]
-# match.is_maximized_to_edges = true
-# title_bar = "off"
 
 # Frame the window being screencast; viewers never see the frame.
 # [[window_rule]]

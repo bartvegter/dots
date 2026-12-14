@@ -12,6 +12,9 @@
 "Mod+C" = { action = "spawn zeditor", repeat = false }
 "Mod+Shift+C" = { action = "spawn vscodium", repeat = false }
 
+# Utilities
+"Mod+X" = { action = "spawn hyprpicker --autocopy --format=hex", repeat = false }
+
 # Noctalia specifics
 "Mod+D" = "spawn noctalia msg panel-toggle launcher"
 "Mod+V" = "spawn noctalia msg panel-toggle clipboard"
@@ -76,9 +79,7 @@
 "Mod+Period" = "window-consume-right"
 "Mod+Shift+Comma" = "window-consume-from-left"
 "Mod+Shift+Period" = "window-consume-from-right"
-# Needs layout.mode = "dwindle".
-# "Mod+Alt+T" = "layout-toggle-split"
-"Mod+W" = { action = "column-toggle-tabbed", repeat = false }
+
 "Mod+Alt+Left" = "column-focus-tab-previous"
 "Mod+Alt+Right" = "column-focus-tab-next"
 "Mod+Alt+H" = "column-focus-tab-previous"

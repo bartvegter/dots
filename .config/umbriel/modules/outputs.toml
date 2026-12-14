@@ -1,0 +1,31 @@
+# ==============================================================================
+# Outputs
+# Outputs are machine-specific. Run `umbriel outputs` to find names and modes.
+# https://docs.noctalia.dev/umbriel/outputs/
+
+# Laptop monitor
+[output.eDP-1]
+focus_at_startup = true
+mode = "2560x1600@90"
+position = [0, 0]
+workspaces = ["3", "4", "5", "9"]
+scale = 1.333333
+
+# Desktop monitor
+[output."Microstep MSI MAG274QRF CA8A201200443"]
+focus_at_startup = true
+mode = "2560x1440@165"
+position = [0, 0]
+workspaces = "global"
+vrr = "fullscreen"
+
+# Office monitors
+[output."LG Electronics BK550Y 012NTBK8G957"]
+mode = "1920x1080@60"
+position = [-960, -1080]
+workspaces = ["1"]
+
+[output."Samsung Electric Company LF24T450F HK7X400732"]
+mode = "1920x1080@75"
+position = [960, -1080]
+workspaces = ["2"]

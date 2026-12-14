@@ -1,0 +1,38 @@
+# ==============================================================================
+# Input
+# Enable NumLock for the first physical keyboard; later devices inherit current locks.
+# https://docs.noctalia.dev/umbriel/input/
+#
+[input]
+middle_click_paste = false
+
+[input.keyboard]
+layout = "us"
+variant = "altgr-intl"
+repeat_rate = 30
+repeat_delay = 400
+numlock_toggle = true
+
+[input.touchpad]
+natural_scroll = true
+accel_profile = "flat"
+sensitivity = 1.0
+
+[input.mouse]
+sensitivity = 0.0
+accel_profile = "flat"
+
+# Backup, in case the global [input.mouse above needs to be modified]
+# [[input.device]]
+# name = "Logitech MX Anywhere 3S"
+# sensitivity = 0.0
+
+[input.focus]
+follows_mouse = "sloppy"
+
+[input.cursor]
+# Commented to follow XCURSOR_THEME env var - uncomment to override here
+# theme = "Bibata-Modern-Classic"
+size = 22
+hardware_cursor = true
+follows_focus = true

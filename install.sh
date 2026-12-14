@@ -29,6 +29,7 @@ BASE_PKGS=(
   hunspell-en_GB
   hunspell-en_US
   hunspell-nl
+  hyprpicker
   imagemagick
   less
   libgepub
@@ -54,7 +55,6 @@ BASE_PKGS=(
   qt6ct-kde
   rocm-smi-lib
   seahorse
-  slurp
   speech-dispatcher
   starship
   sushi
@@ -213,7 +213,7 @@ fi
 printf ":: Checking if paru is installed..."
 if ! command -v paru &>/dev/null; then
   printf ":: Paru not found. Installing now...\n"
-  sudo pacman -Syu --needed --noconfirm base-devel git rust
+  sudo pacman -Syu --needed --noconfirm base-devel git rustup
   rustup default stable
   git clone https://aur.archlinux.org/paru.git "$HOME/paru"
   pushd "$HOME/paru"
