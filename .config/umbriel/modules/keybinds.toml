@@ -16,11 +16,12 @@
 "Mod+X" = { action = "spawn hyprpicker --autocopy --format=hex", repeat = false }
 
 # Noctalia specifics
+"Mod+Comma" = "spawn noctalia msg settings-toggle"
 "Mod+D" = "spawn noctalia msg panel-toggle launcher"
 "Mod+V" = "spawn noctalia msg panel-toggle clipboard"
 "Mod+M" = "spawn noctalia msg panel-toggle control-center"
 "Mod+Shift+M" = "spawn noctalia msg panel-toggle session"
-"Mod+N" = "spawn noctalia msg session-lock"
+"Mod+N" = "spawn noctalia msg session lock"
 "Mod+S" = "spawn noctalia msg screenshot-region"
 "Mod+Shift+S" = "spawn noctalia msg screenshot-window"
 "Mod+Ctrl+S" = "spawn noctalia msg screenshot-fullscreen"
@@ -74,11 +75,6 @@
 "Mod+Equal" = "window-modify-primary-extent +0.02"
 "Mod+Shift+Minus" = "window-modify-secondary-extent -0.02"
 "Mod+Shift+Equal" = "window-modify-secondary-extent +0.02"
-
-"Mod+Comma" = "window-consume-left"
-"Mod+Period" = "window-consume-right"
-"Mod+Shift+Comma" = "window-consume-from-left"
-"Mod+Shift+Period" = "window-consume-from-right"
 
 "Mod+Alt+Left" = "column-focus-tab-previous"
 "Mod+Alt+Right" = "column-focus-tab-next"

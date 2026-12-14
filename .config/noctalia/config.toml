@@ -103,24 +103,25 @@ wallpaper_scheme = "m3-content"
 
 [wallpaper]
 transition = [ "disc" ]
+directory = "~/wallpapers"
 
     [wallpaper.default]
-    path = "/home/bart/Pictures/Wallpapers/mountain_lake.png"
+    path = "/home/bart/wallpapers/mountain_lake.png"
 
     [wallpaper.last]
-    path = "/home/bart/Pictures/Wallpapers/mountain_lake.png"
+    path = "/home/bart/wallpapers/mountain_lake.png"
 
     [wallpaper.monitors.DP-1]
-    path = "/home/bart/Pictures/Wallpapers/mountain_lake.png"
+    path = "/home/bart/wallpapers/mountain_lake.png"
 
     [wallpaper.monitors.DP-3]
-    path = "/home/bart/Pictures/Wallpapers/mountain_lake.png"
+    path = "/home/bart/wallpapers/mountain_lake.png"
 
     [wallpaper.monitors.HDMI-A-1]
-    path = "/home/bart/Pictures/Wallpapers/mountain_lake.png"
+    path = "/home/bart/wallpapers/mountain_lake.png"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/bart/Pictures/Wallpapers/mountain_lake.png"
+    path = "/home/bart/wallpapers/mountain_lake.png"
 
 [weather]
 effects = false
