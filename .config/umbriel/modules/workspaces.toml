@@ -29,6 +29,21 @@ persistent = true
 order = 5
 
 [[workspace]]
+name = "6"
+persistent = false
+order = 6
+
+[[workspace]]
+name = "7"
+persistent = false
+order = 7
+
+[[workspace]]
+name = "8"
+persistent = false
+order = 8
+
+[[workspace]]
 name = "9" # games
 persistent = false
 order = 9

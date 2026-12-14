@@ -8,7 +8,7 @@
 focus_at_startup = true
 mode = "2560x1600@90"
 position = [0, 0]
-workspaces = ["3", "4", "5", "9"]
+workspaces = ["3", "4", "5", "6", "7", "8", "9"]
 scale = 1.333333
 
 # Desktop monitor
