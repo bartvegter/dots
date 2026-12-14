@@ -12,7 +12,7 @@ end
 
 hl.on("hyprland.start", function()
 	launchApp("noctalia")
-	launchApp("syncthingtray-qt6 --wait")
+	launchApp("syncthingtray")
 	launchApp("udiskie")
 
 	launchAppDelayed("sone")

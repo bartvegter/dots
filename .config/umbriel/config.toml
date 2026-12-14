@@ -1,0 +1,54 @@
+# Complete reference: https://docs.noctalia.dev/umbriel/
+# Check edits with `umbriel config validate`.
+
+# ==============================================================================
+# Includes
+#
+[include]
+files = [
+  "modules/appearance.toml",
+  "modules/environment.toml",
+  "modules/events.toml",
+  "modules/inputs.toml",
+  "modules/keybinds.toml",
+  "modules/layerrules.toml",
+  "modules/layout.toml",
+  "modules/outputs.toml",
+  "modules/windowrules.toml",
+  "modules/workspaces.toml"
+]
+
+[include.optional]
+files = [
+  "noctalia.toml"
+]
+
+# ==============================================================================
+# General
+# Optional session examples. XWayland support is enabled by default.
+# https://docs.noctalia.dev/umbriel/configuration/#general
+#
+[general]
+autostart = [
+  "noctalia",
+  "syncthingtray",
+  "udiskie",
+  "vesktop",
+  "which netbird-ui && netbird-ui -daemon-addr 'unix:///var/run/netbird/main.sock'",
+  "gsettings set org.gnome.desktop.interface gtk-theme 'adw-gtk3'",
+  "gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'",
+  "gsettings set org.gnome.desktop.interface icon-theme 'Papirus-Dark'",
+  "busctl call org.freedesktop.Accounts /org/freedesktop/Accounts/User1000 org.freedesktop.Accounts.User SetIconFile s ~/.face"
+]
+mod_key = "Super"
+xwayland_native_resolution = true
+focus_on_activate = true
+
+# ==============================================================================
+# Overview
+# Built-in overview and animation values are used.
+# Overview: https://docs.noctalia.dev/umbriel/workspaces-overview/
+# Animation: https://docs.noctalia.dev/umbriel/animation/
+[overview]
+zoom = 0.4
+close_buttons = false

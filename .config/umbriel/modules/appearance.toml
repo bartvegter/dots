@@ -1,0 +1,10 @@
+# ==============================================================================
+# Appearance
+# Blur uses a smaller radius than the built-in default.
+# https://docs.noctalia.dev/umbriel/appearance/
+#
+[appearance]
+border_width = 0
+
+[appearance.blur]
+radius = 3
