@@ -1,5 +1,6 @@
 [Unit]
 Description=Proton Pass SSH Agent
+PartOf=graphical-session.target
 After=graphical-session.target
 
 [Service]
@@ -8,4 +9,4 @@ ExecStart=/usr/bin/pass-cli ssh-agent start --socket-path %h/.ssh/proton-pass-ag
 Restart=on-failure
 
 [Install]
-WantedBy=default.target
+WantedBy=graphical-session.target

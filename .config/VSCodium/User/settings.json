@@ -132,4 +132,5 @@
     },
   ],
   "sonarlint.focusOnNewCode": false,
+  "editor.fontLigatures": true,
 }
