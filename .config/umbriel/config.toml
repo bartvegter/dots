@@ -31,7 +31,7 @@ files = [
 [general]
 autostart = [
   "noctalia",
-  "syncthingtray",
+  "syncthingtray --wait",
   "udiskie",
   "vesktop",
   "which netbird-ui && netbird-ui -daemon-addr 'unix:///var/run/netbird/main.sock'",
@@ -42,6 +42,7 @@ autostart = [
 ]
 mod_key = "Super"
 xwayland_native_resolution = true
+show_cheatsheet = false
 focus_on_activate = true
 
 # ==============================================================================
