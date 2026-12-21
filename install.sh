@@ -57,7 +57,6 @@ BASE_PKGS=(
   seahorse
   speech-dispatcher
   starship
-  sushi
   tealdeer
   trash-cli
   tumbler
